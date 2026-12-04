@@ -21,4 +21,4 @@ spec:
   prune: true
   sourceRef:
     kind: GitRepository
-    name: prometheus-learn    
+    name: prometheus-learn        
