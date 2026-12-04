@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: argocd-dec
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Harry10799/prometheus-learn.git
+    targetRevision: main
+    path: files/nginx
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: argocd
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
