@@ -1,3 +1,4 @@
 resources:
   - namespace.yaml
   - Helmrepository.yaml 
+  - chart.yaml
