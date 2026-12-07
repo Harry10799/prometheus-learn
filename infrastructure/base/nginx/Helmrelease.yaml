@@ -12,3 +12,5 @@ spec:
         sourceRef:
           kind: HelmRepository
           name: nginx
+  releaseName: nginx
+  interval: 1h
