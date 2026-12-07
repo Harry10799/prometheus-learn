@@ -3,3 +3,16 @@ kind: Kustomization
 resources:
 - gotk-components.yaml
 - gotk-sync.yaml
+
+# patches:
+#   - target:
+#       group: kustomize.toolkit.fluxcd.io
+#       version: v1 
+#       kind: Kustomization
+#       namespace: flux-system
+#     patch: |-
+#       - op : replace
+#         path: /spec/path 
+#         value: ./clusters/prod 
+
+      
